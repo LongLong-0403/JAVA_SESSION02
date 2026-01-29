@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let nameUser = prompt("Tên người dùng:");
+        if (nameUser == "") {
+            console.log("Tên người dùng không được để trống !!!");
+
+        }
+        let role = prompt("Chọn một trong 3 vai trò sau :admin, student, guest");
+        let accountBalanc = prompt("Ví dụ: 500 hoặc để rỗng/0 nếu hết tiền");
+        let statusCard = prompt("Nhập true nếu đang hoạt động, hoặc để rỗng/nhập khác để coi như bị khóa");
+        let DaysPastDue = parseInt(prompt("Nhập số ngày quá hạn:"));
+
+        role = role.toLowerCase();
+
+        console.log("--- HỆ THỐNG MƯỢN TRẢ ---");
+
+        if (role == "admin") {
+            console.log("Chào Admin, bạn có toàn quyền hệ thống");
+        } else if (role == "student") {
+            console.log("Chào sinh viên, bạn có thể mượn sách");
+
+        } else if (role == "guest") {
+            console.log("Chào khách, bạn chỉ có thể đọc tại chỗ");
+
+
+        } else {
+            console.log("Lỗi: Vai trò không hợp lệ!");
+
+        }
+
+        if ((role == "student" || role == "admin") && (accountBalanc > 0) && statusCard == "true") {
+            console.log("ĐƯỢC PHÉP MƯỢN SÁCH");
+
+        } else {
+            console.log("YÊU CẦU BỊ TỪ CHỐI");
+
+        }
+
+        if (DaysPastDue <= 0) {
+            console.log("Cem on ban da tra dung han!!");
+
+        } else if (DaysPastDue > 1 && DaysPastDue < 5) {
+            console.log("Tình trạng quá hạn:" + DaysPastDue);
+
+            console.log("Phạt 5.000đ/ngày." + 5000 * DaysPastDue +"VND");
+
+        } else if (DaysPastDue > 6 && DaysPastDue < 10) {
+            console.log("Tình trạng quá hạn:" + DaysPastDue);
+            console.log("Tiền Phạt:" + 10000 * DaysPastDue +"VND");
+
+
+        } else {
+            console.log("TÀI KHOẢN BỊ KHÓA");
+
+        }
+
+
+    </script>
+</body>
+
+</html>

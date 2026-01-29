@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let nameBook = prompt("Nhập tên sách:"); 
+        let nameBorrower = prompt("Tên người mượn:"); 
+        let level = parseInt(prompt("Mức độ yêu thích(1-5):"));
+
+        if(level==5 || level==4){
+            console.log("Đây là cuốn sách yêu thích của bạn, hãy đọc ngay!");
+            
+        }else if(level ==3){
+            console.log("Sách này khá ổn, có thể mượn");
+            
+        }else if(level==1 ||level==2){
+            console.log("Sách này bạn có thể cân nhắc mượn lại sau");
+            
+        }else{
+            console.log("vui lòng đánh giá mức độ từ 1-5");
+            
+        }
+
+    </script>
+</body>
+</html>

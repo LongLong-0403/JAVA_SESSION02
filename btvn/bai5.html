@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let nameBook = prompt("Nhập tên sách:"); 
+        let static = prompt("Nhập trạng thái sách:(Có sẵn/Đã mượn):"); 
+        let publishedYear = parseInt( prompt("Năm xuất bản:")); 
+        let ageBook = 2026 - publishedYear ;
+        if(static =="có sẵn" && ageBook<5){
+            console.log("Sách này mới và có sẵn để mượn");
+            
+        }else if(static =="đã mượn" && ageBook<10){
+            console.log("Sách này đã mượn nhưng khá mới, có thể mượn lại sau");
+            
+        }else if(static =="đã mượn" && ageBook>10){
+            console.log("Sách này đã mượn và khá cũ");
+            
+        }else if(static =="có sẵn" && ageBook>5){
+            console.log("Sách này có sẵn nhưng đã lâu năm");
+            
+        }else{
+            console.log("Dữ liệu bạn nhập vào không hợp lệ !!!");
+            
+        }
+    </script>
+</body>
+</html>
